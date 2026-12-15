@@ -1,6 +1,6 @@
 {
   "name": "@k-launcher/dsh-vision-control",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "license": "PolyForm-Noncommercial-1.0.0",
   "author": "star-kz",
   "repository": {
@@ -35,7 +35,7 @@
     },
     "manifestVersion": 1,
     "compatibility": {
-      "dsh": ">=0.2.1-rc.2 <0.3.0",
+      "dsh": ">=0.2.1-rc.2 <0.3.0 || ^0.3.0-rc.2",
       "node": ">=20",
       "systems": [
         "win32"
@@ -87,11 +87,11 @@
   ],
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.2.1-rc.2 <0.3.0"
+    "dsh": ">=0.2.1-rc.2 <0.3.0 || ^0.3.0-rc.2"
   },
   "peerDependencies": {
-    "@deepseek-ai/dsh-scope": ">=0.2.1-rc.2 <0.3.0",
-    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.2 <0.3.0"
+    "@deepseek-ai/dsh-scope": ">=0.2.1-rc.2 <0.3.0 || ^0.3.0-rc.2",
+    "@deepseek-ai/dsh-tools": ">=0.2.1-rc.2 <0.3.0 || ^0.3.0-rc.2"
   },
   "peerDependenciesMeta": {
     "@deepseek-ai/dsh-scope": {

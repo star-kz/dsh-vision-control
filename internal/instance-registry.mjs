@@ -27,7 +27,7 @@ const localRegistries = new WeakMap();
  * @returns a registry object with an `instances` Map.
  */
 function registryFor(ctx) {
-  const scope = ctx !== null && typeof ctx === 'object' ? (ctx.root ?? ctx) : null;
+  const scope = ctx !== null && typeof ctx === 'object' ? (ctx[Symbol.for('cordis.root')] ?? ctx.root ?? ctx) : null;
   if (scope === null || (typeof scope !== 'object' && typeof scope !== 'function')) {
     // No context at all: a single module-local registry is the only honest fallback.
     return globalRegistry();

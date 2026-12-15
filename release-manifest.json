@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "name": "@k-launcher/dsh-vision-control",
-  "version": "3.0.1",
-  "builtAt": "2026-11-25T11:55:01.389Z",
-  "releaseBuildId": "248ca662a95ee3c6",
+  "version": "3.0.2",
+  "builtAt": "2026-12-15T08:25:58.332Z",
+  "releaseBuildId": "42dd8f1335b3147f",
   "files": [
     {
       "name": "backend/bridge.js",
@@ -177,8 +177,8 @@
     },
     {
       "name": "internal/instance-registry.mjs",
-      "bytes": 5956,
-      "sha256": "ea5a6d6e86d46147974514304052a224513d9126d0e671ecb38ee437e0b3555b"
+      "bytes": 5990,
+      "sha256": "67f76273d36195ab028480cccaa13d2943158957f5859113adc9cc45c93c2638"
     },
     {
       "name": "internal/lease.mjs",
@@ -412,8 +412,8 @@
     },
     {
       "name": "package.json",
-      "bytes": 2498,
-      "sha256": "f50a2fc58df657e38bc414c4a5a6810abcc0f37dccf504cf4913486a1688554a"
+      "bytes": 2558,
+      "sha256": "19b1c4d83898ce3b35ae9f0d567b6b442f11b3a97c92ed3ba31fd884e233c9a3"
     },
     {
       "name": "README_EN.md",
